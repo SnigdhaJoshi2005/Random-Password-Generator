@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Password Generator</h1>
+
+      <div class="output-row">
+        <input id="password-output" type="text" readonly />
+        <button id="copy-btn" title="Copy to clipboard">📋</button>
+      </div>
+
+      <div class="control-group">
+        <label>
+          Password Length: <span class="length-display" id="length-display">12</span>
+        </label>
+        <input type="range" id="length-slider" min="4" max="64" value="12" />
+      </div>
+
+      <div class="control-group">
+        <label>Character Sets</label>
+        <div class="checkboxes">
+          <label class="checkbox-label">
+            <input type="checkbox" id="chk-uppercase" checked />
+            A–Z
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="chk-lowercase" checked />
+            a–z
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="chk-numbers" checked />
+            0–9
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="chk-symbols" checked />
+            !@#$%
+          </label>
+        </div>
+      </div>
+
+      <button id="generate-btn">Generate Password</button>
+    </div>
+
+    <div class="toast" id="toast">Copied!</div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
